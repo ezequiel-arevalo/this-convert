@@ -2,6 +2,9 @@
 name = "this-convert"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+repository = "https://github.com/ezequiel-arevalo/this-convert"
+description = "Convertidor de imágenes en Rust, con GUI y CLI"
 
 [dependencies]
 image = "0.25.10"
